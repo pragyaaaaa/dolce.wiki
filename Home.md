@@ -1,3 +1,5 @@
+![Preview.](https://github.com/pragyaaaaa/dolce/blob/master/.vscode/preview.png)
+
 Welcome to the dolce wiki!
 This is just a website template I created in order to solidify my understanding of HTML, CSS and some web designing fundamentals in terms of font selection, colour preferences etc. This is solely built using HTML and CSS. The following segment-distribution shows the concepts/learnings involved in various sections that are included in this.
 
