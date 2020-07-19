@@ -1,5 +1,6 @@
 Welcome to the dolce wiki!
 This is just a website template I created in order to solidify my understanding of HTML, CSS and some web designing fundamentals in terms of font selection, colour preferences etc. This is solely built using HTML and CSS. The following segment-distribution shows the concepts/learnings involved in various sections that are included in this.
+
 **Part I: (Header)**
 1.  New HTML elements: header, nav, ul, li
 2.  Put text on an image: make an image darker
